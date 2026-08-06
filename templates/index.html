@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Stock Market Price Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <input type="number" step="any" name="Prev_Close" placeholder="Previous Close" required>
+
+        <input type="number" step="any" name="Open" placeholder="Open Price" required>
+
+        <input type="number" step="any" name="High" placeholder="High Price" required>
+
+        <input type="number" step="any" name="Low" placeholder="Low Price" required>
+
+        <input type="number" step="any" name="VWAP" placeholder="VWAP" required>
+
+        <input type="number" step="any" name="Volume" placeholder="Volume" required>
+
+        <input type="number" step="any" name="Turnover" placeholder="Turnover" required>
+
+        <input type="number" step="any" name="Trades" placeholder="Trades" required>
+
+        <input type="number" step="any" name="Deliverable_Volume" placeholder="Deliverable Volume" required>
+
+        <input type="number" step="any" name="Percent_Deliverable" placeholder="% Deliverable" required>
+
+        <input type="number" step="any" name="price_range" placeholder="Price Range (High - Low)" required>
+
+        <input type="number" step="any" name="Open_Close_diff" placeholder="Open - Close Difference" required>
+
+        <input type="number" step="any" name="Prev_Close_diff" placeholder="Previous Close Difference" required>
+
+        <input type="number" step="any" name="High_Open_diff" placeholder="High - Open Difference" required>
+
+        <input type="number" step="any" name="Close" placeholder="Close Price" required>
+        
+        <button type="submit">Predict</button>
+
+    </form>
+
+    <br>
+
+    <h2>{{ predict_text }}</h2>
+
+</div>
+
+</body>
+</html>
